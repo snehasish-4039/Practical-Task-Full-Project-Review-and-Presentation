@@ -11,19 +11,15 @@
 
 **Absolute improvement:**
 
-[
-81.4% - 75.3% = 6.1 \text{ percentage points}
-]
+
+**81.4% - 75.3% = 6.1%**
+
 
 **Relative improvement:**
 
-[
-\frac{81.4-75.3}{75.3}\times100
-===============================
+$$\frac{81.4 - 75.3}{75.3} \times 100 = \frac{6.1}{75.3} \times 100 \approx 8.1\%$$
 
-\frac{6.1}{75.3}\times100
-\approx 8.1%
-]
+
 
 ### Interpretation
 
@@ -34,10 +30,6 @@ The model improves accuracy by **6.1 percentage points (about 8.1% relative impr
 ### 2. What does a recall of 0.54 mean?
 
 A **recall of 0.54** means that **the model correctly identifies only 54% of employees who actually belong to the top salary quartile**, while **46% are missed (false negatives).**
-
-**Plain English for an HR manager:**
-
-> If there are 100 employees who truly belong in the top salary quartile, the model correctly flags about 54 of them but misses about 46. Therefore, the model should not be relied upon as the only method for identifying high-salary employees.
 
 ---
 
